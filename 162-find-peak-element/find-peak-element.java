@@ -14,9 +14,7 @@ class Solution {
         }
         return low;
     }
-
-        }
-
+}
 
 
 
